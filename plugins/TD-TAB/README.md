@@ -22,6 +22,20 @@ TD-TAB faz parte de uma família de plugins criada para atender às necessidades
 - Integração com cargos, povos, relacionamentos e avisos administrativos.
 - Recursos visuais vinculados ao pacote gerenciado pelo TD-Central.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.13 · DEV** — resumo atualizado em 07/12/2026.
+
+- Evolução dos scoreboards e da recuperação após morte, respawn ou devolução de uma tela vazia por outro sistema.
+- Informações integradas de raça, família, clã e demais sistemas de identidade, conforme as configurações habilitadas.
+- Módulo de hologramas com edição de texto, formatação e placeholders.
+- Páginas, intervalo de troca, indicador de progresso e linhas de itens ou blocos.
+
+[Conheça os recursos e as atualizações do TD-TAB](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

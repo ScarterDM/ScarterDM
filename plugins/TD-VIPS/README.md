@@ -22,6 +22,20 @@ TD-VIPS faz parte de uma família de plugins criada para atender às necessidade
 - Gestão de duração, remoção e congelamento do benefício.
 - Persistência de registros, controle de expiração e placeholders.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.4-DEV.1 · DEV** — resumo atualizado em 07/12/2026.
+
+- Tipos de VIP, chaves de ativação, duração, usos e histórico de concessões.
+- Listagem dos tipos disponíveis e orientações de geração de chaves pelo console.
+- Escolha livre de um Guia por ativação de passe elegível, pela integração com o guardião do TD-Magia.
+- Benefício de até 12 homes no TD-HUB, aplicado durante a vigência do VIP sem apagar homes quando ele expira.
+
+[Conheça os recursos e as atualizações do TD-VIPS](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

@@ -22,6 +22,20 @@ TD-Chat faz parte de uma família de plugins criada para atender às necessidade
 - Preferências de bloqueio integradas aos serviços centrais.
 - Layouts de mensagem com identificação do jogador e integrações compatíveis.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.9 · DEV** — resumo atualizado em 07/12/2026.
+
+- Sobrenome familiar no nome de apresentação do chat, sem alterar o login, o UUID ou a autenticação.
+- Cabeças de jogadores integradas às mensagens e revisão das proporções do atlas no Bedrock.
+- Canais e preferências de comunicação integrados à administração da comunidade.
+- Canal exclusivo de clã pela integração com o TD-Guerras, mantendo a conversa separada de observadores externos.
+
+[Conheça os recursos e as atualizações do TD-Chat](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

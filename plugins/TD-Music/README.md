@@ -22,6 +22,20 @@ TD-Music faz parte de uma família de plugins criada para atender às necessidad
 - Continuidade dos dados e da organização do projeto existente.
 - Separação entre o gerenciamento musical e os serviços centrais do pacote.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**DEV 1.2 - RC2 · DEV** — resumo atualizado em 07/12/2026.
+
+- TD BOX comuns e administrativas para organizar a reprodução de áudio no servidor.
+- Playlists e controle das faixas disponíveis conforme os recursos configurados.
+- A versão interna disponível continua DEV 1.2 - RC2. A adoção do novo nome de arquivo não representa uma nova compilação musical.
+- A página reúne as funções existentes; novos áudios e disponibilidade dependem da configuração e da validação dos clientes.
+
+[Conheça os recursos e as atualizações do TD-Music](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

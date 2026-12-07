@@ -22,6 +22,22 @@ TD-Magia faz parte de uma família de plugins criada para atender às necessidad
 - Habilidades ativas e passivas com duração, recarga e efeitos.
 - Configurações por povo e magia, catálogo extensível e integração com NPCs.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.19 · DEV** — resumo atualizado em 07/12/2026.
+
+- Fadas, Elfos e Colossos com atributos, magias e passivas configuráveis.
+- Revisão das varinhas, descrições, livros raciais e organização dos menus.
+- Cada Guia é apresentado como uma Ânima: uma extensão da alma concedida pelos deuses para guiar e proteger o jogador.
+- Coleção e administração de Guias, espécies e alimentação em português, com preservação dos nomes personalizados.
+- Verificações de persistência de itens, conservação de equipamentos, concessões e comportamento após reinício.
+- Na entrega DEV.19 foram registrados 91 testes unitários e 59 verificações de integração no Paper; isso não equivale a uma homologação gráfica de todos os clientes.
+
+[Conheça os recursos e as atualizações do TD-Magia](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

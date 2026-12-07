@@ -1,3 +1,5 @@
+> **Projeto descontinuado.** Esta apresentação é apenas um registro histórico e não integra o catálogo ativo da família TD.
+
 <p align="center"><img src="assets/banner.svg" alt="TD-Ranks — Trindade Craft" width="100%"></p>
 
 <p align="center"><b>Estatísticas e rankings com períodos bem definidos.</b><br>Um projeto de <a href="https://github.com/ScarterDM">ScarterDM</a>, exclusivo para a <b>Trindade Craft</b>.</p>

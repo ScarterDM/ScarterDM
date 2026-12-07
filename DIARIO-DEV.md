@@ -4,6 +4,16 @@
 
 > Registros técnicos resumidos de trabalhos em desenvolvimento. DEV não significa lançamento oficial.
 
+## 7 de dezembro de 2026
+
+- Atualização das apresentações dos 14 plugins ativos, com resumos de funcionalidades e melhorias documentadas por projeto.
+- Destaques: Guias e Ânimas no TD-Magia; persistência de inventários e equipamentos; guardiões; anúncios de raça; hologramas; integração de VIPs; famílias, cerimônias e portais.
+- Novo padrão dos nomes dos JARs privados, com horário de Manaus. As versões internas e as pastas não foram alteradas por essa renomeação.
+- Inclusão da apresentação do TD-Portals e identificação do TD-Ranks como descontinuado.
+- Nenhuma promoção para OFICIAL ou publicação de fontes/executáveis neste repositório.
+
+[Ver o catálogo e as atualizações por plugin](ATUALIZACOES-TD.md).
+
 ## 24 de novembro de 2026
 
 Horários de Manaus (UTC−4), agrupados pela hora dos registros de desenvolvimento.

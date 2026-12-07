@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="TD-Mod — Trindade Craft" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="TD-MOD — Trindade Craft" width="100%"></p>
 
 <p align="center"><b>Ferramentas para o Poder Moderador da Trindade Craft.</b><br>Um projeto de <a href="https://github.com/ScarterDM">ScarterDM</a>, exclusivo para a <b>Trindade Craft</b>.</p>
 
@@ -6,7 +6,7 @@
 
 ## Sobre o projeto
 
-TD-Mod faz parte de uma família de plugins criada para atender às necessidades do próprio servidor Trindade Craft. Sua proposta é **ferramentas para o Poder Moderador da Trindade Craft**, mantendo a integração com os demais sistemas da comunidade.
+TD-MOD faz parte de uma família de plugins criada para atender às necessidades do próprio servidor Trindade Craft. Sua proposta é **ferramentas para o Poder Moderador da Trindade Craft**, mantendo a integração com os demais sistemas da comunidade.
 
 ## O que o projeto reúne
 
@@ -21,6 +21,20 @@ TD-Mod faz parte de uma família de plugins criada para atender às necessidades
 - Grilhão como instrumento de atuação e investigação.
 - Inspeção, coleta de provas e registros associados às ações.
 - Efeitos de custódia, proteção e avisos aos membros autorizados.
+
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.4 · DEV** — resumo atualizado em 07/12/2026.
+
+- Denúncias e relatos de bugs organizados em filas e ferramentas de atendimento.
+- Consulta das penas em andamento e acesso a ajustes ou reversões, conforme a autoridade responsável.
+- Grilhão com custódia, inspeção de inventários e coleta de provas.
+- Registros das ações e comunicação com os integrantes autorizados do Poder Moderador.
+
+[Conheça os recursos e as atualizações do TD-MOD](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
 
 ## Navegação no servidor
 

@@ -3,5 +3,8 @@
   "canal": "DEV",
   "distribuicao_publica": false,
   "exclusivo": "Trindade Craft",
-  "desenvolvedor": "ScarterDM"
+  "desenvolvedor": "ScarterDM",
+  "versao_interna_acervo": "DEV 1.2 - RC2",
+  "pagina_atualizada_em": "2026-12-07",
+  "historico": "ATUALIZACOES.md"
 }

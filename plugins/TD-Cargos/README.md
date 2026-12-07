@@ -22,6 +22,20 @@ TD-Cargos faz parte de uma família de plugins criada para atender às necessida
 - Fluxos de aprovação e delegação definidos para a Trindade Craft.
 - Integração com o TD-Central para demandas e respostas externas.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**2.0.0-DEV.10 · DEV** — resumo atualizado em 07/12/2026.
+
+- Organização dos poderes Imperial, Senatorial, Moderador e Arcano, além da Catedral Imperial.
+- Nomeações, remoções, prorrogações e suspensões com regras de competência entre cargos.
+- Gabinete compartilhado para solicitações de outros plugins, incluindo pedidos de cerimônias do TD-Social.
+- Autorização e acompanhamento das decisões por integrações com o TD-Central.
+
+[Conheça os recursos e as atualizações do TD-Cargos](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

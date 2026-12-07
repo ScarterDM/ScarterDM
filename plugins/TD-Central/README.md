@@ -22,6 +22,20 @@ TD-Central faz parte de uma família de plugins criada para atender às necessid
 - Seleção de áudios e gerenciamento dos conteúdos incluídos no pacote.
 - Integração com a identidade visual e os recursos solicitados pelo TD-TAB.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.14 · DEV** — resumo atualizado em 07/12/2026.
+
+- Recuperação do serviço de pacote Java no início do servidor e no reload próprio, com trabalho em segundo plano.
+- Validação separada de porta, TLS, ZIP e acesso público, com diagnóstico de DNS e orientação no console e no menu.
+- Centralização dos recursos visuais e dos serviços compartilhados da família TD.
+- Evolução do portal com ativação por PIN, sessões, avisos de acesso e mecanismos de privacidade.
+
+[Conheça os recursos e as atualizações do TD-Central](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

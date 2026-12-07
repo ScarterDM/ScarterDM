@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="TD-Hub — Trindade Craft" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="TD-HUB — Trindade Craft" width="100%"></p>
 
 <p align="center"><b>Navegação, acolhimento e utilidades para a Trindade Craft.</b><br>Um projeto de <a href="https://github.com/ScarterDM">ScarterDM</a>, exclusivo para a <b>Trindade Craft</b>.</p>
 
@@ -6,7 +6,7 @@
 
 ## Sobre o projeto
 
-TD-Hub faz parte de uma família de plugins criada para atender às necessidades do próprio servidor Trindade Craft. Sua proposta é **navegação, acolhimento e utilidades para a Trindade Craft**, mantendo a integração com os demais sistemas da comunidade.
+TD-HUB faz parte de uma família de plugins criada para atender às necessidades do próprio servidor Trindade Craft. Sua proposta é **navegação, acolhimento e utilidades para a Trindade Craft**, mantendo a integração com os demais sistemas da comunidade.
 
 ## O que o projeto reúne
 
@@ -21,6 +21,20 @@ TD-Hub faz parte de uma família de plugins criada para atender às necessidades
 - Homes, warps, solicitações de teleporte e navegação.
 - Correio, recursos de horário e ferramentas administrativas.
 - Integração com menus e serviços dos demais plugins TD.
+
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**2.0.0-DEV.11 · DEV** — resumo atualizado em 07/12/2026.
+
+- Editor administrativo do menu global: reorganização de itens, nomes, ícones, descrições e submenus.
+- Atalhos integrados para Raças e Magias, Guias e outros menus registrados pelos plugins.
+- Lista de jogadores autenticados, histórico do dia, quantidade de acessos, tempo de jogo e tempo AFK.
+- Avisos de entrada somente após a autenticação e título de carregamento em teleportes relevantes.
+
+[Conheça os recursos e as atualizações do TD-HUB](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
 
 ## Navegação no servidor
 

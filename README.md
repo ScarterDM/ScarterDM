@@ -26,19 +26,23 @@ Cada projeto tem uma apresentação própria. Os plugins são **exclusivos da Tr
 | Projeto | Especialidade |
 |---|---|
 | [TD-Central](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Central) | Integrações, identidade visual e serviços compartilhados. |
-| [TD-Hub](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Hub) | Navegação, acolhimento e utilidades para a Trindade Craft. |
+| [TD-HUB](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Hub) | Navegação, acolhimento e utilidades para a Trindade Craft. |
 | [TD-TAB](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-TAB) | Scoreboards, lista de jogadores e informações visuais. |
 | [TD-Chat](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Chat) | Canais, mensagens e preferências de comunicação. |
 | [TD-Cargos](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Cargos) | Hierarquias, mandatos e decisões institucionais. |
-| [TD-Mod](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Mod) | Ferramentas para o Poder Moderador da Trindade Craft. |
+| [TD-MOD](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Mod) | Ferramentas para o Poder Moderador da Trindade Craft. |
 | [TD-VIPS](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-VIPS) | Chaves VIP e permissões temporárias organizadas. |
-| [TD-Ranks](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Ranks) | Estatísticas e rankings com períodos bem definidos. |
 | [TD-Social](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Social) | Igreja, devoção, moral e relacionamentos. |
 | [TD-Magia](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Magia) | Um mundo de habilidades para a Trindade Craft. |
 | [TD-Guerras](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Guerras) | Organização coletiva e conflitos no universo TD. |
 | [TD-NPC](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-NPC) | Gerenciamento de NPCs e integração com a família TD. |
 | [TD-Extras](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Extras) | Comportamentos, interações e fenômenos especiais. |
 | [TD-Music](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Music) | Música e áudio integrados à experiência do servidor. |
+| [TD-Portals](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Portals) | Portais administrativos, portais de lã e viagens pelo universo Trindade. |
+
+## Recursos e atualizações
+
+[Explore a evolução dos 14 plugins da família TD](ATUALIZACOES-TD.md): Guias e Ânimas, raças e magia, genealogia, cerimônias, clãs, hologramas, portais e melhorias de administração. Os registros em DEV estão identificados separadamente dos lançamentos oficiais.
 
 ## Desenvolvimento personalizado
 

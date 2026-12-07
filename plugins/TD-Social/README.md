@@ -22,6 +22,20 @@ TD-Social faz parte de uma família de plugins criada para atender às necessida
 - Pedidos, cerimônias, registros e certidões.
 - Informações sociais do jogador e estrutura para evolução familiar.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.5 · DEV** — resumo atualizado em 07/12/2026.
+
+- Carteira de amigos com pedidos de aceite, limites e integração com bloqueios de contato.
+- Famílias, sobrenomes e filiação preservados ao longo da história do personagem.
+- Funerais solicitados pela igreja e submetidos ao gabinete responsável.
+- Convites para família e amigos, velório, mensagens de homenagem e condução do cortejo.
+
+[Conheça os recursos e as atualizações do TD-Social](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

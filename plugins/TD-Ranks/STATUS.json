@@ -1,7 +1,9 @@
 {
   "plugin": "TD-Ranks",
-  "canal": "DEV",
+  "canal": "DESCONTINUADO",
   "distribuicao_publica": false,
   "exclusivo": "Trindade Craft",
-  "desenvolvedor": "ScarterDM"
+  "desenvolvedor": "ScarterDM",
+  "ativo": false,
+  "pagina_atualizada_em": "2026-12-07"
 }

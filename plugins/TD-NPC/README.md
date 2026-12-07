@@ -22,6 +22,20 @@ TD-NPC faz parte de uma família de plugins criada para atender às necessidades
 - Preservação e leitura dos dados legados previstos na migração.
 - Separação dos efeitos e comportamentos extras para o TD-Extras.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.5 · DEV** — resumo atualizado em 07/12/2026.
+
+- Reorganização do antigo TD-Mobs com foco em NPCs e compatibilidade com o TD-Central.
+- Leitura dos dados legados previstos na migração, preservando os NPCs e seus ajustes.
+- Atores temporários isolados para cerimônias, sem misturar personagens de cena aos NPCs permanentes.
+- Integração com os oráculos e guardiões do TD-Magia.
+
+[Conheça os recursos e as atualizações do TD-NPC](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

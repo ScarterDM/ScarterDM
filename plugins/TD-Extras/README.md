@@ -22,6 +22,20 @@ TD-Extras faz parte de uma família de plugins criada para atender às necessida
 - Recursos de interação com entidades e iluminação configuráveis.
 - Base modular para expandir as experiências extras do servidor.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.7 · DEV** — resumo atualizado em 07/12/2026.
+
+- Poses como sentar, deitar, girar, nadar fora d’água e outras expressões disponíveis conforme os módulos.
+- Ajustes de assentos em superfícies, lajes e escadas, além das interações de montaria entre jogadores.
+- Carregar criaturas vivas com limites de tempo, reposicionamento e restauração de escala e comportamento ao soltar.
+- Integração com as habilidades do Colosso no TD-Magia.
+
+[Conheça os recursos e as atualizações do TD-Extras](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.

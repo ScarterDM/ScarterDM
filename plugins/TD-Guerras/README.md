@@ -22,6 +22,20 @@ TD-Guerras faz parte de uma família de plugins criada para atender às necessid
 - Base para regras e evolução dos recursos de conflito.
 - Organização modular para acrescentar sistemas sem misturar responsabilidades.
 
+
+<!-- td-evolution:start -->
+## Evolução documentada
+
+**1.0.0-DEV.2 · DEV** — resumo atualizado em 07/12/2026.
+
+- Identidade por tag e cores, recrutamento, convites, hierarquia e permissões administrativas.
+- Sede do clã, teleportes entre integrantes e histórico das decisões.
+- Tesouraria coletiva própria, integração com a carteira pessoal e extratos com responsáveis.
+- Cofre com controles de capacidade, operações registradas e recuperação conservadora.
+
+[Conheça os recursos e as atualizações do TD-Guerras](ATUALIZACOES.md). O histórico reúne entregas anteriores e melhorias recentes; não representa aprovação OFICIAL.
+<!-- td-evolution:end -->
+
 ## Navegação no servidor
 
 Os comandos disponíveis dependem dos módulos habilitados e das permissões do jogador.
