@@ -4,9 +4,16 @@
 
 Desenvolvido por **ScarterDM**, exclusivamente para a **Trindade Craft**.
 
-**Acervo atual:** 1.0.0-DEV.19 · **Canal:** DEV · **Página atualizada:** 07/12/2026.
+**Acervo atual:** 1.0.0-DEV.20 · **Canal:** DEV · **Página atualizada:** 07/12/2026.
 
 Este resumo reúne funções existentes e melhorias documentadas. A data da página não transforma DEV em lançamento oficial.
+
+## Correção DEV.20 — magias ofensivas
+
+- Corrigida a leitura de regiões do WorldGuard: uma flag de combate não definida deixa de bloquear indevidamente Espinho Ancestral, Domínio das Raízes, Impacto e Destruição.
+- Proibições explícitas continuam respeitadas. Recusas por proteção ocorrem antes da reserva de cargas e recarga.
+- Orientações específicas para o Colosso e as Raízes substituem a mensagem genérica de alvo. Falhas na integração de proteção são diagnosticadas no console.
+- Validação DEV.20: 94 testes unitários e 14 verificações no Paper com WorldGuard. O salto do Impacto teve trajetória controlada pelo teste; não houve avaliação gráfica Java/Bedrock.
 
 ## Raças e magia
 

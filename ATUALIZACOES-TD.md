@@ -16,7 +16,7 @@ Todos os projetos são exclusivos da **Trindade Craft**. Para uma solução pers
 | [TD-MOD](plugins/TD-Mod/README.md) | 1.0.0-DEV.4 | [Recursos e atualizações](plugins/TD-Mod/ATUALIZACOES.md) |
 | [TD-VIPS](plugins/TD-VIPS/README.md) | 1.0.4-DEV.1 | [Recursos e atualizações](plugins/TD-VIPS/ATUALIZACOES.md) |
 | [TD-Social](plugins/TD-Social/README.md) | 1.0.0-DEV.5 | [Recursos e atualizações](plugins/TD-Social/ATUALIZACOES.md) |
-| [TD-Magia](plugins/TD-Magia/README.md) | 1.0.0-DEV.19 | [Recursos e atualizações](plugins/TD-Magia/ATUALIZACOES.md) |
+| [TD-Magia](plugins/TD-Magia/README.md) | 1.0.0-DEV.20 | [Recursos e atualizações](plugins/TD-Magia/ATUALIZACOES.md) |
 | [TD-Guerras](plugins/TD-Guerras/README.md) | 1.0.0-DEV.2 | [Recursos e atualizações](plugins/TD-Guerras/ATUALIZACOES.md) |
 | [TD-NPC](plugins/TD-NPC/README.md) | 1.0.0-DEV.5 | [Recursos e atualizações](plugins/TD-NPC/ATUALIZACOES.md) |
 | [TD-Extras](plugins/TD-Extras/README.md) | 1.0.0-DEV.7 | [Recursos e atualizações](plugins/TD-Extras/ATUALIZACOES.md) |

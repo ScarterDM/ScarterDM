@@ -26,7 +26,7 @@ TD-Magia faz parte de uma família de plugins criada para atender às necessidad
 <!-- td-evolution:start -->
 ## Evolução documentada
 
-**1.0.0-DEV.19 · DEV** — resumo atualizado em 07/12/2026.
+**1.0.0-DEV.20 · DEV** — resumo atualizado em 07/12/2026.
 
 - Fadas, Elfos e Colossos com atributos, magias e passivas configuráveis.
 - Revisão das varinhas, descrições, livros raciais e organização dos menus.
