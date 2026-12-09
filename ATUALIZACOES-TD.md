@@ -2,7 +2,7 @@
 
 [Perfil de ScarterDM](README.md) · [Diário DEV](DIARIO-DEV.md) · [Notas oficiais](NOTAS-OFICIAIS.md)
 
-> Apresentações atualizadas em 7 de dezembro de 2026. Os resumos reúnem o histórico documentado e as entregas DEV mais recentes; não significam que todos os plugins foram recompilados hoje ou aprovados como OFICIAL.
+> As páginas registram suas próprias datas de atualização. Os resumos reúnem o histórico documentado e as entregas DEV mais recentes; não significam que todos os plugins foram recompilados juntos ou aprovados como OFICIAL.
 
 Todos os projetos são exclusivos da **Trindade Craft**. Para uma solução personalizada, procure **ScarterDM** e solicite um orçamento. Fontes, JARs e configurações do servidor permanecem privados.
 
@@ -22,6 +22,7 @@ Todos os projetos são exclusivos da **Trindade Craft**. Para uma solução pers
 | [TD-Extras](plugins/TD-Extras/README.md) | 1.0.0-DEV.7 | [Recursos e atualizações](plugins/TD-Extras/ATUALIZACOES.md) |
 | [TD-Music](plugins/TD-Music/README.md) | DEV 1.2 - RC2 | [Recursos e atualizações](plugins/TD-Music/ATUALIZACOES.md) |
 | [TD-Portals](plugins/TD-Portals/README.md) | 1.0.0-DEV.1 | [Recursos e atualizações](plugins/TD-Portals/ATUALIZACOES.md) |
+| [TD-Terrenos](plugins/TD-Terrenos/README.md) | 1.0.0-DEV.1 | [Recursos e atualizações](plugins/TD-Terrenos/ATUALIZACOES.md) |
 
 ## Como os arquivos privados são identificados
 

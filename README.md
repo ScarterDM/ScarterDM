@@ -39,10 +39,11 @@ Cada projeto tem uma apresentação própria. Os plugins são **exclusivos da Tr
 | [TD-Extras](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Extras) | Comportamentos, interações e fenômenos especiais. |
 | [TD-Music](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Music) | Música e áudio integrados à experiência do servidor. |
 | [TD-Portals](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Portals) | Portais administrativos, portais de lã e viagens pelo universo Trindade. |
+| [TD-Terrenos](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Terrenos) | Propriedades, regiões administrativas, moradores e gestão territorial. |
 
 ## Recursos e atualizações
 
-[Explore a evolução dos 14 plugins da família TD](ATUALIZACOES-TD.md): Guias e Ânimas, raças e magia, genealogia, cerimônias, clãs, hologramas, portais e melhorias de administração. Os registros em DEV estão identificados separadamente dos lançamentos oficiais.
+[Explore a evolução dos 15 plugins da família TD](ATUALIZACOES-TD.md): Guias e Ânimas, raças e magia, genealogia, cerimônias, clãs, hologramas, portais e melhorias de administração. Os registros em DEV estão identificados separadamente dos lançamentos oficiais.
 
 ## Desenvolvimento personalizado
 
