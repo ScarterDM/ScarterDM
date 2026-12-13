@@ -9,8 +9,8 @@ Todos os projetos são exclusivos da **Trindade Craft**. Para uma solução pers
 | Plugin | Versão interna no acervo DEV | Conheça a evolução |
 |---|---|---|
 | [TD-Central](plugins/TD-Central/README.md) | 1.0.0-DEV.14 | [Recursos e atualizações](plugins/TD-Central/ATUALIZACOES.md) |
-| [TD-HUB](plugins/TD-Hub/README.md) | 2.0.0-DEV.11 | [Recursos e atualizações](plugins/TD-Hub/ATUALIZACOES.md) |
-| [TD-TAB](plugins/TD-TAB/README.md) | 1.0.0-DEV.13 | [Recursos e atualizações](plugins/TD-TAB/ATUALIZACOES.md) |
+| [TD-HUB](plugins/TD-Hub/README.md) | 2.0.0-DEV.13 | [Recursos e atualizações](plugins/TD-Hub/ATUALIZACOES.md) |
+| [TD-TAB](plugins/TD-TAB/README.md) | 1.0.0-DEV.24 | [Recursos e atualizações](plugins/TD-TAB/ATUALIZACOES.md) |
 | [TD-Chat](plugins/TD-Chat/README.md) | 1.0.0-DEV.9 | [Recursos e atualizações](plugins/TD-Chat/ATUALIZACOES.md) |
 | [TD-Cargos](plugins/TD-Cargos/README.md) | 2.0.0-DEV.10 | [Recursos e atualizações](plugins/TD-Cargos/ATUALIZACOES.md) |
 | [TD-MOD](plugins/TD-Mod/README.md) | 1.0.0-DEV.4 | [Recursos e atualizações](plugins/TD-Mod/ATUALIZACOES.md) |

@@ -26,7 +26,7 @@ TD-TAB faz parte de uma família de plugins criada para atender às necessidades
 <!-- td-evolution:start -->
 ## Evolução documentada
 
-**1.0.0-DEV.13 · DEV** — resumo atualizado em 07/12/2026.
+**1.0.0-DEV.24 · DEV** — resumo atualizado em 13/12/2026.
 
 - Evolução dos scoreboards e da recuperação após morte, respawn ou devolução de uma tela vazia por outro sistema.
 - Informações integradas de raça, família, clã e demais sistemas de identidade, conforme as configurações habilitadas.

@@ -4,9 +4,19 @@
 
 Desenvolvido por **ScarterDM**, exclusivamente para a **Trindade Craft**.
 
-**Acervo atual:** 1.0.0-DEV.13 · **Canal:** DEV · **Página atualizada:** 07/12/2026.
+**Acervo atual:** 1.0.0-DEV.24 · **Canal:** DEV · **Página atualizada:** 13/12/2026.
 
 Este resumo reúne funções existentes e melhorias documentadas. A data da página não transforma DEV em lançamento oficial.
+
+## DEV.24 — Guias e identificação sobre a cabeça
+
+- Exclusão de Guias do holograma adicional de vida por identificação na API de pets, preservando a apresentação própria do Guia.
+- Ajuste de identificação Bedrock quando o protocolo não é informado pelo tradutor de versões.
+- Recuperação da equipe que oculta o nome nativo, evitando sobreposição com a interface personalizada, e cache de cores por identidade lógica da equipe.
+- Os recursos de Galeria/Cinema existentes foram preservados nesta correção.
+
+Validação desta entrega conjunta: 64 testes unitários e 35 verificações integradas no Paper. Sem teste visual em dispositivo Bedrock nem reinício acionado na hospedagem de produção.
+
 
 ## Identidade de jogadores
 

@@ -26,7 +26,7 @@ TD-HUB faz parte de uma família de plugins criada para atender às necessidades
 <!-- td-evolution:start -->
 ## Evolução documentada
 
-**2.0.0-DEV.11 · DEV** — resumo atualizado em 07/12/2026.
+**2.0.0-DEV.13 · DEV** — resumo atualizado em 13/12/2026.
 
 - Editor administrativo do menu global: reorganização de itens, nomes, ícones, descrições e submenus.
 - Atalhos integrados para Raças e Magias, Guias e outros menus registrados pelos plugins.

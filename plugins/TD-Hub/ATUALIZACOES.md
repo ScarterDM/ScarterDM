@@ -4,9 +4,20 @@
 
 Desenvolvido por **ScarterDM**, exclusivamente para a **Trindade Craft**.
 
-**Acervo atual:** 2.0.0-DEV.11 · **Canal:** DEV · **Página atualizada:** 07/12/2026.
+**Acervo atual:** 2.0.0-DEV.13 · **Canal:** DEV · **Página atualizada:** 13/12/2026.
 
 Este resumo reúne funções existentes e melhorias documentadas. A data da página não transforma DEV em lançamento oficial.
+
+## DEV.13 — fiscalização, interface e reinício
+
+- Fiscalização administrativa de placas, alterações em livros e nomes dados a itens na bigorna, sem avisos por simples prévia.
+- Lista de plugins com apresentação em linha e detalhes interativos nos nomes TD.
+- Editor de menu com adição de itens/comandos, edição, remoção e restauração, respeitando permissões do jogador.
+- Retorno do raio visual nativo sem dano nos teleportes do TD-HUB, preservando as preferências de desativação.
+- Reinício completo com aviso de um minuto, marcos de trinta e dez segundos, títulos, bossbar prioritária e cancelamento. O retorno do processo exige API do painel ou script de reinício configurado.
+
+Validação desta entrega conjunta: 64 testes unitários e 35 verificações integradas no Paper. Sem teste visual em dispositivo Bedrock nem reinício acionado na hospedagem de produção.
+
 
 ## Menu do jogador e acolhimento
 
