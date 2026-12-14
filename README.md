@@ -6,14 +6,18 @@ Sou **ScarterDM**, programador e criador de plugins, especializado no desenvolvi
 
 Transformo as necessidades da comunidade em sistemas próprios: administração, interação social, magia, identidade visual e experiências de jogo. Meu foco é construir projetos organizados, modulares e preparados para evoluir junto com o servidor.
 
-## 🛠️ Últimos trabalhos
+## 🛠️ Em desenvolvimento · 14 de dezembro de 2026
 
-**24 de novembro de 2026 · Família TD**
+A **Família TD** reúne **17 plugins** exclusivos da Trindade Craft. Veja os destaques em desenvolvimento.
 
-| Plugin | Desenvolvimento recente | Canal |
-|---|---|---|
-| [TD-Central](plugins/TD-Central) | Evolução da integração com o portal, gerenciamento de acesso e ajustes de compatibilidade. | `DEV` |
-| [TD-Cargos](plugins/TD-Cargos) | Equipe jornalística, convites e correções no gerenciamento administrativo de cargos. | `DEV` |
+| Projeto | O que muda para os jogadores |
+|---|---|
+| [TD-Games](plugins/TD-Games) | Convites para partidas de damas, forca e outros minijogos. |
+| [TD-Terrenos](plugins/TD-Terrenos) | O tempo ativo rende saldo para ampliar terrenos. |
+| [TD-Bot](plugins/TD-Bot) e [TD-Chat](plugins/TD-Chat) | Integração opcional do chat global com o WhatsApp. |
+| [TD-HUB](plugins/TD-Hub) e [TD-TAB](plugins/TD-TAB) | Ajustes nos efeitos de teleporte e na identificação visual dos Guias. |
+
+**Deep Freeze** · A compatibilidade com Java 26.4 e Bedrock 26.70 está em avaliação. Ainda não há confirmação de suporte para a família completa.
 
 [**📅 Diário de desenvolvimento por horário**](DIARIO-DEV.md) · [**📜 Notas oficiais dos plugins**](NOTAS-OFICIAIS.md)
 
@@ -40,10 +44,12 @@ Cada projeto tem uma apresentação própria. Os plugins são **exclusivos da Tr
 | [TD-Music](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Music) | Música e áudio integrados à experiência do servidor. |
 | [TD-Portals](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Portals) | Portais administrativos, portais de lã e viagens pelo universo Trindade. |
 | [TD-Terrenos](https://github.com/ScarterDM/ScarterDM/tree/main/plugins/TD-Terrenos) | Propriedades, regiões administrativas, moradores e gestão territorial. |
+| [TD-Bot](plugins/TD-Bot) | Comunicação entre o servidor e o WhatsApp. |
+| [TD-Games](plugins/TD-Games) | Minijogos entre amigos, com convites e placares. |
 
 ## Recursos e atualizações
 
-[Explore a evolução dos 15 plugins da família TD](ATUALIZACOES-TD.md): Guias e Ânimas, raças e magia, genealogia, cerimônias, clãs, hologramas, portais e melhorias de administração. Os registros em DEV estão identificados separadamente dos lançamentos oficiais.
+[Explore a evolução dos 17 plugins da família TD](ATUALIZACOES-TD.md): Guias e Ânimas, raças e magia, genealogia, cerimônias, clãs, hologramas, portais e melhorias de administração. Os registros em DEV estão identificados separadamente dos lançamentos oficiais.
 
 ## Desenvolvimento personalizado
 

@@ -15,7 +15,9 @@ Plugin de **ScarterDM**, exclusivo para a **Trindade Craft**, com propriedades d
 - Administração de regiões em volume ou toda altura, embargos e condições de proteção.
 - Integrações de proteção com os sistemas de magia e efeitos da família TD.
 
-**Estado:** 1.0.0-DEV.1. A entrega está em desenvolvimento e não equivale à aprovação para produção. Não promete equivalência integral a todas as flags do WorldGuard; cidades e nações permanecem futuras.
+O tempo ativo gera saldo para ampliar propriedades. O menu Lar mostra o saldo e permite converter cartas de expansão antigas.
+
+**Estado:** 1.0.0-DEV.3. A entrega está em desenvolvimento e não equivale à aprovação para produção. Não promete equivalência integral a todas as flags do WorldGuard; cidades e nações permanecem futuras.
 
 [Recursos e evolução](ATUALIZACOES.md)
 

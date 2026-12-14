@@ -4,6 +4,11 @@
 
 > Registros técnicos resumidos de trabalhos em desenvolvimento. DEV não significa lançamento oficial.
 
+## 14 de dezembro de 2026
+
+- Catálogo atualizado com TD-Bot e TD-Games e revisão das apresentações de TD-Chat e TD-Terrenos.
+- Primeira análise de compatibilidade com Deep Freeze. Testes em servidor e nos clientes continuam pendentes.
+
 ## 7 de dezembro de 2026
 
 - Atualização das apresentações dos 14 plugins ativos, com resumos de funcionalidades e melhorias documentadas por projeto.

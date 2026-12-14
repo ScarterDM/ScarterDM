@@ -4,7 +4,9 @@
 
 Desenvolvido por **ScarterDM**, exclusivamente para a **Trindade Craft**.
 
-**Acervo atual:** 1.0.0-DEV.9 · **Canal:** DEV · **Página atualizada:** 07/12/2026.
+**Acervo atual:** 1.0.0-DEV.10 · **Canal:** DEV · **Página atualizada:** 14/12/2026.
+
+A integração opcional com o TD-Bot considera mensagens globais entregues e exclui conversas privadas.
 
 Este resumo reúne funções existentes e melhorias documentadas. A data da página não transforma DEV em lançamento oficial.
 

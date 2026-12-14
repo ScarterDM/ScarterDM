@@ -1,5 +1,9 @@
 # TD-Terrenos — evolução
 
+## 1.0.0-DEV.3
+
+O tempo ativo gera saldo para ampliar propriedades. O menu Lar mostra o saldo e permite converter cartas de expansão antigas.
+
 ## 1.0.0-DEV.1
 
 Primeira implementação de propriedades, regiões administrativas e gestão territorial.

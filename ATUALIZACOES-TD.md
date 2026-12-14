@@ -11,7 +11,7 @@ Todos os projetos são exclusivos da **Trindade Craft**. Para uma solução pers
 | [TD-Central](plugins/TD-Central/README.md) | 1.0.0-DEV.14 | [Recursos e atualizações](plugins/TD-Central/ATUALIZACOES.md) |
 | [TD-HUB](plugins/TD-Hub/README.md) | 2.0.0-DEV.13 | [Recursos e atualizações](plugins/TD-Hub/ATUALIZACOES.md) |
 | [TD-TAB](plugins/TD-TAB/README.md) | 1.0.0-DEV.24 | [Recursos e atualizações](plugins/TD-TAB/ATUALIZACOES.md) |
-| [TD-Chat](plugins/TD-Chat/README.md) | 1.0.0-DEV.9 | [Recursos e atualizações](plugins/TD-Chat/ATUALIZACOES.md) |
+| [TD-Chat](plugins/TD-Chat/README.md) | 1.0.0-DEV.10 | [Recursos e atualizações](plugins/TD-Chat/ATUALIZACOES.md) |
 | [TD-Cargos](plugins/TD-Cargos/README.md) | 2.0.0-DEV.10 | [Recursos e atualizações](plugins/TD-Cargos/ATUALIZACOES.md) |
 | [TD-MOD](plugins/TD-Mod/README.md) | 1.0.0-DEV.4 | [Recursos e atualizações](plugins/TD-Mod/ATUALIZACOES.md) |
 | [TD-VIPS](plugins/TD-VIPS/README.md) | 1.0.4-DEV.1 | [Recursos e atualizações](plugins/TD-VIPS/ATUALIZACOES.md) |
@@ -22,7 +22,9 @@ Todos os projetos são exclusivos da **Trindade Craft**. Para uma solução pers
 | [TD-Extras](plugins/TD-Extras/README.md) | 1.0.0-DEV.7 | [Recursos e atualizações](plugins/TD-Extras/ATUALIZACOES.md) |
 | [TD-Music](plugins/TD-Music/README.md) | DEV 1.2 - RC2 | [Recursos e atualizações](plugins/TD-Music/ATUALIZACOES.md) |
 | [TD-Portals](plugins/TD-Portals/README.md) | 1.0.0-DEV.1 | [Recursos e atualizações](plugins/TD-Portals/ATUALIZACOES.md) |
-| [TD-Terrenos](plugins/TD-Terrenos/README.md) | 1.0.0-DEV.1 | [Recursos e atualizações](plugins/TD-Terrenos/ATUALIZACOES.md) |
+| [TD-Terrenos](plugins/TD-Terrenos/README.md) | 1.0.0-DEV.3 | [Recursos e atualizações](plugins/TD-Terrenos/ATUALIZACOES.md) |
+| [TD-Bot](plugins/TD-Bot/README.md) | 3.0.0-DEV.12 | [Recursos e atualizações](plugins/TD-Bot/ATUALIZACOES.md) |
+| [TD-Games](plugins/TD-Games/README.md) | 1.0.0-DEV.1 | [Recursos e atualizações](plugins/TD-Games/ATUALIZACOES.md) |
 
 ## Como os arquivos privados são identificados
 
@@ -30,4 +32,4 @@ As entregas passam a usar nomes como `TD-HUB [DEZ-7M1935].jar`: mês, dia e hora
 
 ## Projetos fora do catálogo ativo
 
-TD-Ranks está descontinuado e sua apresentação anterior é mantida apenas como registro. TD-Bot não integra a família ativa. TD-Bank não faz parte deste acervo.
+TD-Ranks está descontinuado e sua apresentação anterior é mantida apenas como registro. TD-Bank não faz parte deste acervo.

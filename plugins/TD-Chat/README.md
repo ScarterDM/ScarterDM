@@ -26,7 +26,7 @@ TD-Chat faz parte de uma família de plugins criada para atender às necessidade
 <!-- td-evolution:start -->
 ## Evolução documentada
 
-**1.0.0-DEV.9 · DEV** — resumo atualizado em 07/12/2026.
+**1.0.0-DEV.10 · DEV** — integração opcional com o TD-Bot para mensagens globais entregues.
 
 - Sobrenome familiar no nome de apresentação do chat, sem alterar o login, o UUID ou a autenticação.
 - Cabeças de jogadores integradas às mensagens e revisão das proporções do atlas no Bedrock.
