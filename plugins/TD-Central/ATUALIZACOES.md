@@ -4,7 +4,9 @@
 
 Desenvolvido por **ScarterDM**, exclusivamente para a **Trindade Craft**.
 
-**Acervo atual:** 1.0.0-DEV.14 · **Canal:** DEV · **Página atualizada:** 07/12/2026.
+**Acervo atual:** 1.0.0-DEV.15 · **Canal:** DEV · **Página atualizada:** 14/12/2026.
+
+A DEV.15 atualiza a identificação dos pacotes de recursos para Java 26.4 e preserva a seleção de pacotes para clientes antigos. A validação visual continua pendente.
 
 Este resumo reúne funções existentes e melhorias documentadas. A data da página não transforma DEV em lançamento oficial.
 

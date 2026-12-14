@@ -8,7 +8,7 @@ Todos os projetos são exclusivos da **Trindade Craft**. Para uma solução pers
 
 | Plugin | Versão interna no acervo DEV | Conheça a evolução |
 |---|---|---|
-| [TD-Central](plugins/TD-Central/README.md) | 1.0.0-DEV.14 | [Recursos e atualizações](plugins/TD-Central/ATUALIZACOES.md) |
+| [TD-Central](plugins/TD-Central/README.md) | 1.0.0-DEV.15 | [Recursos e atualizações](plugins/TD-Central/ATUALIZACOES.md) |
 | [TD-HUB](plugins/TD-Hub/README.md) | 2.0.0-DEV.13 | [Recursos e atualizações](plugins/TD-Hub/ATUALIZACOES.md) |
 | [TD-TAB](plugins/TD-TAB/README.md) | 1.0.0-DEV.24 | [Recursos e atualizações](plugins/TD-TAB/ATUALIZACOES.md) |
 | [TD-Chat](plugins/TD-Chat/README.md) | 1.0.0-DEV.10 | [Recursos e atualizações](plugins/TD-Chat/ATUALIZACOES.md) |

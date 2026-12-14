@@ -26,7 +26,9 @@ TD-Central faz parte de uma família de plugins criada para atender às necessid
 <!-- td-evolution:start -->
 ## Evolução documentada
 
-**1.0.0-DEV.14 · DEV** — resumo atualizado em 07/12/2026.
+**1.0.0-DEV.15 · DEV** — resumo atualizado em 14/12/2026.
+
+A DEV.15 atualiza a identificação dos pacotes de recursos para Java 26.4 e preserva a seleção de pacotes para clientes antigos. A validação visual continua pendente.
 
 - Recuperação do serviço de pacote Java no início do servidor e no reload próprio, com trabalho em segundo plano.
 - Validação separada de porta, TLS, ZIP e acesso público, com diagnóstico de DNS e orientação no console e no menu.

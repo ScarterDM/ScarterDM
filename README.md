@@ -12,6 +12,7 @@ A **Família TD** reúne **17 plugins** exclusivos da Trindade Craft. Veja os de
 
 | Projeto | O que muda para os jogadores |
 |---|---|
+| [TD-Central](plugins/TD-Central) | Ajustes nos pacotes de recursos para o Java 26.4 e no cache de versões anteriores. |
 | [TD-Games](plugins/TD-Games) | Convites para partidas de damas, forca e outros minijogos. |
 | [TD-Terrenos](plugins/TD-Terrenos) | O tempo ativo rende saldo para ampliar terrenos. |
 | [TD-Bot](plugins/TD-Bot) e [TD-Chat](plugins/TD-Chat) | Integração opcional do chat global com o WhatsApp. |
